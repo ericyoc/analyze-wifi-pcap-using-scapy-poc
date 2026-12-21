@@ -91,8 +91,19 @@ It is important to be aware of the potential risks associated with Wi-Fi network
 
 Feel free to customize and enhance the script based on your specific analysis requirements and adapt it to your network environment.
 
+## Disclaimer
 **Disclaimer**
 This repository is intended for educational and research purposes.
+
+## Community Reviews
+
+Have you explored or used this proof of concept? Your
+feedback on its technical approach, usability, and
+educational value is welcome.
+
+[![AI Lounge Reviews](https://ai.lounge.ai/api/review-badge/repo/ericyoc--analyze-wifi-pcap-using-scapy-poc)](https://ai.lounge.ai/member-repos/ericyoc--analyze-wifi-pcap-using-scapy-poc#reviews)
+
+[Submit a review on AI Lounge](https://ai.lounge.ai/review/repo/ericyoc--analyze-wifi-pcap-using-scapy-poc?via=maker)
 
 ## License
 Copyright 2024 Eric Yocam
